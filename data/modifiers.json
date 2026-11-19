@@ -1,0 +1,38 @@
+{
+  "oat-milk": {
+    "group": "milk", "label": "oat milk", "ingredients": ["oat milk"],
+    "sweetness": 0, "intensity": 0, "moods": ["calm"], "flavors": ["nutty"]
+  },
+  "almond-milk": {
+    "group": "milk", "label": "almond milk", "ingredients": ["almond milk"],
+    "sweetness": 0, "intensity": 0, "moods": ["calm"], "flavors": ["nutty"]
+  },
+  "coconut-milk": {
+    "group": "milk", "label": "coconut milk", "ingredients": ["coconut milk"],
+    "sweetness": 0, "intensity": 0, "moods": ["uplifting"], "flavors": ["tropical"]
+  },
+  "vanilla-syrup": {
+    "group": "syrup", "label": "vanilla", "ingredients": ["vanilla syrup"],
+    "sweetness": 1, "intensity": 0, "moods": ["cozy"], "flavors": ["vanilla"]
+  },
+  "caramel-syrup": {
+    "group": "syrup", "label": "caramel", "ingredients": ["caramel syrup"],
+    "sweetness": 1, "intensity": 0, "moods": ["cozy", "romantic"], "flavors": ["caramel"]
+  },
+  "hazelnut-syrup": {
+    "group": "syrup", "label": "hazelnut", "ingredients": ["hazelnut syrup"],
+    "sweetness": 1, "intensity": 0, "moods": ["cozy"], "flavors": ["hazelnut"]
+  },
+  "peppermint-syrup": {
+    "group": "syrup", "label": "peppermint", "ingredients": ["peppermint syrup"],
+    "sweetness": 1, "intensity": 0, "moods": ["fantastical"], "flavors": ["peppermint"]
+  },
+  "extra-shot": {
+    "group": "shot", "label": "extra shot", "ingredients": ["extra espresso shot"],
+    "sweetness": 0, "intensity": 1, "moods": ["energetic"], "flavors": ["roasty"]
+  },
+  "iced": {
+    "group": "temperature", "label": "iced", "ingredients": ["ice"],
+    "sweetness": 0, "intensity": 0, "moods": ["uplifting"], "flavors": [], "temperature": "iced"
+  }
+}

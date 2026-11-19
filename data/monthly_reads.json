@@ -1,0 +1,23 @@
+[
+  {
+    "month": "January",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "beverage_id": "caramel-macchiato",
+    "blurb": "A witty, romantic classic. The caramel sweetness suits its warmth and slow courtship."
+  },
+  {
+    "month": "February",
+    "title": "Rebecca",
+    "author": "Daphne du Maurier",
+    "beverage_id": "caffe-mocha",
+    "blurb": "A gothic mystery with a quiet, uneasy tone. Dark chocolate and espresso match its atmosphere."
+  },
+  {
+    "month": "March",
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "beverage_id": "chai-tea-latte",
+    "blurb": "A cozy journey through a fantastical world. Warm spice fits the hearth-and-road feel."
+  }
+]

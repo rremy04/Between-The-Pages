@@ -1,0 +1,9 @@
+{
+  "name": "between-the-pages",
+  "private": true,
+  "description": "Book and beverage pairing API and frontend. The backend is Python; these scripts are thin wrappers.",
+  "scripts": {
+    "dev": "cd backend && ../.venv/bin/uvicorn app.main:create_app --factory --reload",
+    "test": "cd backend && ../.venv/bin/python -m pytest"
+  }
+}

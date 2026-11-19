@@ -1,0 +1,10 @@
+[
+  {"base": "caffe-latte", "modifiers": ["oat-milk", "vanilla-syrup"]},
+  {"base": "caramel-macchiato", "modifiers": ["almond-milk", "extra-shot"]},
+  {"base": "chai-tea-latte", "modifiers": ["almond-milk", "peppermint-syrup"]},
+  {"base": "matcha-latte", "modifiers": ["coconut-milk", "vanilla-syrup"]},
+  {"base": "cold-brew", "modifiers": ["caramel-syrup", "coconut-milk"]},
+  {"base": "pike-place-roast", "modifiers": ["hazelnut-syrup", "extra-shot"]},
+  {"base": "flat-white", "modifiers": ["hazelnut-syrup", "oat-milk"]},
+  {"base": "americano", "modifiers": ["iced", "caramel-syrup"]}
+]
